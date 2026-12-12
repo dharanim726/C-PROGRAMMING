@@ -7,7 +7,7 @@ void pass_reset(){
      long ph_number;
     printf("Enter Phone Number to reset password:");
     scanf("%ld",&ph_number);
-    if (ph_number < 1000000000 || ph_number > 9999999999) 
+    if (ph_number < 1000000000 || ph_number > 9999999999)
     {
     printf("Invalid Phone Number\nEnter 10 digit.\n");
     return;
