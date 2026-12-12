@@ -9,12 +9,12 @@ void pass_reset(){
     scanf("%ld",&ph_number);
     if (ph_number < 1000000000 || ph_number > 9999999999) 
     {
-    printf("Invalid Phone Number Enter 10 digits.\n");
+    printf("Invalid Phone Number\nEnter 10 digit.\n");
     return;
     }
     srand(time(0));
     int OTP=10000+rand()%9000;
-    printf("OTP has sent to your phone number\n");
+    printf("OTP has sent to your phone number.\n");
     printf("%d",OTP);
     int user_otp;
     printf("\nEnter OTP:");
@@ -26,17 +26,17 @@ void pass_reset(){
        printf("Confirm new password:\n");
          scanf("%s", confirm_pass);
          if (strcmp(user_pass, confirm_pass) == 0) {
-        printf("Password reset done successfully\n");
+        printf("Password reset done successfully.\n");
              }
          else {
-          printf("Password does not match\n");
+          printf("Password does not match.\n");
            }
         
         return;
     
     }
       else{
-        printf("Wrong OTP\nTry again");
+        printf("Wrong OTP\nTry again.");
     pass_reset();
     }
      }    
