@@ -17,10 +17,10 @@ void main(){
         }
     }
     if(flag==1){
-        printf("element found at position: %d",mid+1);
+        printf("Element found at position: %d",mid+1);
     }
         else{
-            printf("element not found");
+            printf("Element not found");
         }
         
     }
